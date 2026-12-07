@@ -70,11 +70,15 @@ export function initPwa() {
     }
   });
 
-  if (iosCloseBtn && iosModal) {
-    iosCloseBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      iosModal.classList.remove('is-open');
-    });
+  const iosDoneBtn = document.getElementById('btn-ios-done');
+  const closeIosModal = (e) => {
+    e.stopPropagation();
+    if (iosModal) iosModal.classList.remove('is-open');
+  };
+
+  if (iosModal) {
+    if (iosCloseBtn) iosCloseBtn.addEventListener('click', closeIosModal);
+    if (iosDoneBtn) iosDoneBtn.addEventListener('click', closeIosModal);
     iosModal.addEventListener('click', (e) => {
       if (e.target === iosModal) {
         iosModal.classList.remove('is-open');
