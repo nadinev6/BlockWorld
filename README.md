@@ -9,10 +9,9 @@
 </p>
 
 <p align="center">
-  <!-- Replace with your deployed URLs once live -->
-  <a href="https://your-site.pages.dev"><strong>Play Live Demo</strong></a>
+  <a href="https://blockworld.nadine-72e.workers.dev/"><strong>Play Full Game</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://codepen.io/YOUR_USERNAME/pen/YOUR_PEN_ID"><strong>Try on CodePen</strong></a>
+  <a href="https://codepen.io/editor/N-V-the-sans/pen/01a213de-97b7-7681-ac0e-12ddd1705991"><strong>Legacy CodePen Version</strong></a>
 </p>
 
 ---
@@ -74,15 +73,13 @@ npm run preview
 
 ## Add to iPad Home Screen (PWA)
 
-Once deployed to HTTPS (such as Cloudflare Pages):
-
-1. Open the game URL in **Safari** on an iPad or iPhone.
+1. Open [blockworld.nadine-72e.workers.dev](https://blockworld.nadine-72e.workers.dev/) in **Safari** on an iPad or iPhone.
 2. Tap the **Share** button (or the in-app install icon in the top-right corner).
 3. Choose **Add to Home Screen** to launch full-screen with offline support.
 
-## CodePen Export
+## Legacy CodePen Version
 
-Want to share or remix the game in a free 3-panel CodePen Pen without a bundler? Pre-packaged files (`index.html`, `styles.css`, and a single ES module `script.js` loading Three.js via `esm.sh`) are ready in [`exports/codepen/`](exports/codepen/).
+An earlier standalone prototype is also available to view and remix directly on CodePen: [Block World Adventures (Legacy CodePen)](https://codepen.io/editor/N-V-the-sans/pen/01a213de-97b7-7681-ac0e-12ddd1705991).
 
 ## Tech Stack
 
