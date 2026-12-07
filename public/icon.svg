@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b88ff" />
+      <stop offset="100%" stop-color="#7cd4ff" />
+    </linearGradient>
+    <linearGradient id="star" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4a3" />
+      <stop offset="50%" stop-color="#ffd33a" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#sky)" />
+  <!-- Voxel Island Cube -->
+  <polygon points="64,62 104,78 64,94 24,78" fill="#68c938" />
+  <polygon points="24,78 64,94 64,112 24,96" fill="#8b5a2b" />
+  <polygon points="104,78 64,94 64,112 104,96" fill="#6d431e" />
+  <!-- Grass Lip -->
+  <polygon points="24,78 64,94 64,99 24,83" fill="#4fa827" />
+  <polygon points="104,78 64,94 64,99 104,83" fill="#3f8f1d" />
+  <!-- Cherry Tree -->
+  <rect x="40" y="58" width="9" height="18" rx="1" fill="#7c4a21" />
+  <rect x="29" y="42" width="31" height="20" rx="5" fill="#f9a8d4" />
+  <rect x="35" y="34" width="20" height="14" rx="4" fill="#fbcfe8" />
+  <!-- Golden Star -->
+  <polygon
+    points="84,18 89,31 103,32 92,41 95,55 84,47 73,55 76,41 65,32 79,31"
+    fill="url(#star)"
+    stroke="#ffffff"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+</svg>

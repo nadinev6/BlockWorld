@@ -1,0 +1,6 @@
+{
+  "name": "Block World Adventures",
+  "description": "Explore themed 3D block islands in first-person mode, build with magnetic pixel blocks, and experiment with custom gravity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
